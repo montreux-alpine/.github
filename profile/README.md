@@ -1,4 +1,4 @@
-[![Montreux Alpine](https://raw.githubusercontent.com/montreux-alpine/.github/main/profile/banner.svg)](https://montreuxalpine.ch)
+[![Montreux Alpine](https://github.com/montreux-alpine/.github/raw/refs/heads/main/profile/banner.svg)](https://montreuxalpine.ch)
 
 We build software for the work that happens every day: the portal clients sign into, the dashboard a team checks each morning, and the integrations that keep records in sync.
 
